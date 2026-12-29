@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "claim-trail-engine"
+version = "0.1.0"
+description = "Offline fictional claims workflow and audit simulator"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+dependencies = []
+
+[project.scripts]
+claim-trail-engine = "claim_trail_engine.cli:main"
+
+[tool.setuptools]
+packages = ["claim_trail_engine"]

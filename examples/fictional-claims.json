@@ -1,0 +1,17 @@
+{
+  "policy": {"version": "DEMO-V1", "review_hours": 24, "appeal_hours": 48},
+  "as_of": "2027-01-05T10:00:00Z",
+  "events": [
+    {"id":"E1","claim":"CASE-A","at":"2027-01-01T10:00:00Z","role":"intake","action":"register","reason":"received"},
+    {"id":"E2","claim":"CASE-A","at":"2027-01-01T11:00:00Z","role":"reviewer","action":"begin","reason":"received"},
+    {"id":"E3","claim":"CASE-A","at":"2027-01-01T12:00:00Z","role":"reviewer","action":"request_documents","reason":"documents_needed"},
+    {"id":"E4","claim":"CASE-A","at":"2027-01-02T11:00:00Z","role":"intake","action":"receive_documents","reason":"documents_received"},
+    {"id":"E5","claim":"CASE-A","at":"2027-01-02T12:00:00Z","role":"reviewer","action":"begin","reason":"received"},
+    {"id":"E6","claim":"CASE-A","at":"2027-01-02T13:00:00Z","role":"reviewer","action":"close_review","reason":"review_complete"},
+    {"id":"E7","claim":"CASE-A","at":"2027-01-04T13:00:00Z","role":"requester","action":"request_appeal","reason":"request_review"},
+    {"id":"E7","claim":"CASE-A","at":"2027-01-04T13:00:00Z","role":"requester","action":"request_appeal","reason":"request_review"},
+    {"id":"E8","claim":"CASE-A","at":"2027-01-04T14:00:00Z","role":"reviewer","action":"begin_appeal","reason":"received"},
+    {"id":"E9","claim":"CASE-A","at":"2027-01-04T14:00:00Z","role":"appeal_reviewer","action":"begin_appeal","reason":"received"},
+    {"id":"E10","claim":"CASE-A","at":"2027-01-05T10:00:00Z","role":"appeal_reviewer","action":"close_appeal","reason":"appeal_complete"}
+  ]
+}
